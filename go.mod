@@ -2,7 +2,7 @@ module go-timer
 
 go 1.25.0
 
-require fyne.io/fyne/v2 v2.8.2
+require fyne.io/fyne/v2 v2.8.3
 
 require (
 	fyne.io/systray v1.12.3-0.20260810170012-af4e8e793ec4 // indirect
